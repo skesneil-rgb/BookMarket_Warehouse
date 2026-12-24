@@ -1,22 +1,34 @@
 # -*- coding: utf-8 -*-
 """
-warehouse.py — 資料清洗、SQLite3 星狀倉儲與多格式儲存模組（副程式 2）
-=======================================================================
-架構設計：Repository 設計模式（BookDataWarehouse）
-功能涵蓋：
-  1. Pandas 五道資料清洗與特徵工程管線：
-     - MD5 指紋去重（drop_duplicates(subset=['book_hash'])）
-     - 型別強制轉換（pd.to_numeric(..., errors='coerce')）
-     - 智慧缺失值處理（作者補「未知作者」、價格採組中位數、無星等保留 NaN 並建 has_rating）
-     - lambda 衍生特徵計算（price_tier / savings_twd / discount_pct / title_length）
-     - 維度表 Merge 整合（pd.merge(..., how='left')）
-  2. SQLite3 星狀架構（Star Schema）資料倉儲（data/book_warehouse.db）：
-     - 事實表：books（PRIMARY KEY book_hash + 複合索引 market, category, sale_price_twd）
-     - 維度表：dim_categories
-     - 匯率表：exchange_rates
-  3. 4 組 SQL JOIN / GROUP BY / HAVING 聚合查詢並載入 Pandas
-  4. 參數化 SQL LIKE 關鍵字檢索（search_books）
-  5. 多格式同步匯出：CSV (UTF-8-SIG) / JSON / XML (ElementTree)
+warehouse.py - 資料清洗、SQLite3 星狀倉儲與多格式儲存模組 (副程式 2)
+==============================================================================
+負責人員：智慧商務系 曾仕杰 (C114156230)
+開發分支：docs/warehouse-notes
+架構設計：Repository 設計模式 (BookDataWarehouse)
+
+【模組核心職責】
+本模組負責接收爬蟲端 (crawler.py) 收集之原始跨市場書籍資料，執行五道
+Pandas 清洗與特徵工程管線，寫入 SQLite3 星狀架構資料倉儲，並提供聚合查詢、
+關鍵字檢索及多格式匯出功能，作為 visualizer.py 視覺化模組之資料來源。
+
+【核心功能涵蓋】
+1. Pandas 五道資料清洗與特徵工程管線：
+   - MD5 指紋去重 (drop_duplicates(subset=['book_hash']))
+   - 型別強制轉換 (pd.to_numeric(..., errors='coerce'))
+   - 智慧缺失值處理 (作者補「未知作者」、價格採組中位數、無星等保留 NaN 並建 has_rating 標記)
+   - lambda 衍生特徵計算 (price_tier / savings_twd / discount_pct / title_length)
+   - 維度表 Merge 整合 (pd.merge(..., how='left'))
+2. SQLite3 星狀架構 (Star Schema) 資料倉儲 (data/book_warehouse.db)：
+   - 事實表：books (PRIMARY KEY book_hash + 複合索引 market, category, sale_price_twd)
+   - 維度表：dim_categories
+   - 匯率表：exchange_rates
+3. 4 組 SQL JOIN / GROUP BY / HAVING 聚合查詢並載入 Pandas DataFrame
+4. 參數化 SQL LIKE 關鍵字檢索 (search_books)
+5. 多格式同步匯出：CSV (UTF-8-SIG) / JSON / XML (ElementTree)
+
+【備註】
+- 此次提交僅補充模組職責、分工資訊與架構文件說明，未更動任何資料清洗、SQLite 寫入與價格帶分級邏輯。
+==============================================================================
 """
 
 import json
