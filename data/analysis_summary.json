@@ -1,0 +1,66 @@
+{
+  "exchange_rate": {
+    "base_currency": "GBP",
+    "target_currency": "TWD",
+    "rate": 42.2227,
+    "updated_at": "Tue, 22 Dec 2026 00:02:31 +0000",
+    "source": "open.er-api.com (Live API)"
+  },
+  "cleaning_stats": {
+    "raw_count": 92,
+    "dedup_removed": 0,
+    "cleaned_count": 92,
+    "missing_rating_count": 0
+  },
+  "market_summary": {
+    "tw_count": 0,
+    "tw_avg_price_twd": 0.0,
+    "tw_median_price_twd": 0.0,
+    "tw_std_price_twd": 0.0,
+    "tw_avg_discount_pct": 0.0,
+    "tw_avg_savings_twd": 0.0,
+    "intl_count": 92,
+    "intl_avg_price_twd": 1499.21,
+    "intl_median_price_twd": 1546.4,
+    "intl_std_price_twd": 624.02,
+    "overall_price_ratio": null
+  },
+  "category_price_ratios": [
+    {
+      "category": "人文社科",
+      "tw_avg_twd": null,
+      "intl_avg_twd": 1416.9,
+      "price_ratio": null
+    },
+    {
+      "category": "商業理財",
+      "tw_avg_twd": null,
+      "intl_avg_twd": 1370.5,
+      "price_ratio": null
+    },
+    {
+      "category": "心理勵志",
+      "tw_avg_twd": null,
+      "intl_avg_twd": 1715.1,
+      "price_ratio": null
+    },
+    {
+      "category": "文學小說",
+      "tw_avg_twd": null,
+      "intl_avg_twd": 1555.2,
+      "price_ratio": null
+    },
+    {
+      "category": "電腦與科學",
+      "tw_avg_twd": null,
+      "intl_avg_twd": 1397.1,
+      "price_ratio": null
+    }
+  ],
+  "correlations": {
+    "tw_rank_vs_price": null,
+    "tw_rank_vs_discount": null,
+    "intl_rating_vs_price": -0.0876
+  },
+  "top_tw_authors": []
+}

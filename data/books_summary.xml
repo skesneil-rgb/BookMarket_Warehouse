@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BookMarketWarehouseReport>
+  <ExchangeRate>
+    <base_currency>GBP</base_currency>
+    <target_currency>TWD</target_currency>
+    <rate>42.2227</rate>
+    <updated_at>Tue, 22 Dec 2026 00:02:31 +0000</updated_at>
+    <source>open.er-api.com (Live API)</source>
+  </ExchangeRate>
+  <MarketSummary>
+    <tw_count>0</tw_count>
+    <tw_avg_price_twd>0.0</tw_avg_price_twd>
+    <tw_median_price_twd>0.0</tw_median_price_twd>
+    <tw_std_price_twd>0.0</tw_std_price_twd>
+    <tw_avg_discount_pct>0.0</tw_avg_discount_pct>
+    <tw_avg_savings_twd>0.0</tw_avg_savings_twd>
+    <intl_count>92</intl_count>
+    <intl_avg_price_twd>1499.21</intl_avg_price_twd>
+    <intl_median_price_twd>1546.4</intl_median_price_twd>
+    <intl_std_price_twd>624.02</intl_std_price_twd>
+    <overall_price_ratio>None</overall_price_ratio>
+  </MarketSummary>
+  <CategoryPriceRatios>
+    <Category>
+      <category>人文社科</category>
+      <tw_avg_twd>None</tw_avg_twd>
+      <intl_avg_twd>1416.9</intl_avg_twd>
+      <price_ratio>None</price_ratio>
+    </Category>
+    <Category>
+      <category>商業理財</category>
+      <tw_avg_twd>None</tw_avg_twd>
+      <intl_avg_twd>1370.5</intl_avg_twd>
+      <price_ratio>None</price_ratio>
+    </Category>
+    <Category>
+      <category>心理勵志</category>
+      <tw_avg_twd>None</tw_avg_twd>
+      <intl_avg_twd>1715.1</intl_avg_twd>
+      <price_ratio>None</price_ratio>
+    </Category>
+    <Category>
+      <category>文學小說</category>
+      <tw_avg_twd>None</tw_avg_twd>
+      <intl_avg_twd>1555.2</intl_avg_twd>
+      <price_ratio>None</price_ratio>
+    </Category>
+    <Category>
+      <category>電腦與科學</category>
+      <tw_avg_twd>None</tw_avg_twd>
+      <intl_avg_twd>1397.1</intl_avg_twd>
+      <price_ratio>None</price_ratio>
+    </Category>
+  </CategoryPriceRatios>
+  <Correlations>
+    <tw_rank_vs_price>None</tw_rank_vs_price>
+    <tw_rank_vs_discount>None</tw_rank_vs_discount>
+    <intl_rating_vs_price>-0.0876</intl_rating_vs_price>
+  </Correlations>
+</BookMarketWarehouseReport>
