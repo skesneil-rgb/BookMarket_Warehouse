@@ -459,3 +459,5 @@ def load_raw_cache(cache_path: str = os.path.join("data", "raw_books_cache.json"
         )
     with open(cache_path, "r", encoding="utf-8") as f:
         return json.load(f)
+
+# 姚承廷 (C114156213) 確認 crawler.py 爬蟲模組完成
