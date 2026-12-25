@@ -1,15 +1,26 @@
 # -*- coding: utf-8 -*-
 """
-visualizer.py — 多維度靜態與互動視覺化模組（副程式 3）
-=======================================================
+visualizer.py - 多維度靜態與互動視覺化模組 (副程式 3)
+==============================================================================
+負責人員：智慧商務系 曾仕杰 (C114156230)
+開發分支：docs/visualizer-notes
 類別封裝：BookVisualizer
-輸出成果（存放於 output/ 目錄）：
-  1. 01_avg_price_comparison.png     — 各分類平均售價跨市場長條圖（台灣 vs 國際）
-  2. 02_price_distribution_boxplot.png — 跨市場各分類定價分佈與離群值箱型圖
-  3. 03_discount_and_rank_analysis.png — 博客來折扣直方圖 + 暢銷名次對售價迴歸趨勢圖
-  4. 04_rating_and_price_heatmap.png   — 國際書城星等箱型圖 + 分類 × 星等熱力圖
-  5. 05_price_tier_and_top_authors.png — 台灣價格帶占比圓餅圖 + Top 10 暢銷作者排行圖
-  6. 06_interactive_dashboard.html     — Plotly 2×2 互動式整合儀表板
+
+【模組核心職責】
+本模組負責接收 warehouse.py 清洗與聚合後的跨市場書籍資料，透過 Matplotlib /
+Seaborn 與 Plotly 產出 5 張高解析度靜態分析圖表及 1 份互動式儀表板。
+
+【輸出成果 (統一存放於 output/ 目錄)】
+1. 01_avg_price_comparison.png     - 各分類平均售價跨市場長條圖 (台灣 vs 國際)
+2. 02_price_distribution_boxplot.png - 跨市場各分類定價分佈與離群值箱型圖
+3. 03_discount_and_rank_analysis.png - 博客來折扣直方圖 + 暢銷名次對售價迴歸趨勢圖
+4. 04_rating_and_price_heatmap.png   - 國際書城星等箱型圖 + 分類 x 星等熱力圖
+5. 05_price_tier_and_top_authors.png - 台灣價格帶占比圓餅圖 + Top 10 暢銷作者排行圖
+6. 06_interactive_dashboard.html     - Plotly 2x2 互動式整合儀表板
+
+【備註】
+- 確認相關圖表與 HTML 儀表板檔案已完整產出於 output/ 目錄下。
+==============================================================================
 """
 
 import os
